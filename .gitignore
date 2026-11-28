@@ -1,0 +1,7 @@
+# Derleme çıktıları
+/main
+/main.dSYM/
+/lab26.11/
+
+# macOS dosyaları
+.DS_Store
